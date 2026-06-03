@@ -1,0 +1,3 @@
+INSERT INTO Serie VALUES
+(7, 2),
+(8, 3);
